@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and API keys
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Local configuration
+.n8n/
+node_modules/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
